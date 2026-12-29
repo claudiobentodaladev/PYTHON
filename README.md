@@ -264,10 +264,10 @@ You do not need to declare a variable with a keyword. Assignment creates the nam
 ### 2.1 Assigning and changing values
 
 ```python
-language = "Python"
+language = "JavaScript"
 print(language)
 
-language = "JavaScript"
+language = "Python"
 print(language)
 ```
 
