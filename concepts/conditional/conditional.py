@@ -1,5 +1,6 @@
-sede = x
-if "x" in sede:
-    print("Ok")
+age = 17
+
+if age >= 18:
+    print("An adult")
 else:
-    print("NO")
+    print("Not an adult")
