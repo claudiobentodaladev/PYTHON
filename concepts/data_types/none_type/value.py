@@ -1,4 +1,4 @@
 user = None
 
-print(user)
+print(user is None)
 print(type(user))
