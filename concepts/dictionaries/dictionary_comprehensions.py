@@ -1,0 +1,4 @@
+numbers = [1, 2, 3, 4]
+
+squares = {number: number ** 2 for number in numbers}
+print(squares)
